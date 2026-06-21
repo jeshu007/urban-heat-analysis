@@ -1,0 +1,169 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(
+        135deg,
+        #dbeafe,
+        #bfdbfe,
+        #e0f2fe,
+        #f0f9ff
+    );
+    background-size:400% 400%;
+    animation:gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+header{
+    background:linear-gradient(90deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.hero{
+    text-align:center;
+    padding:30px;
+}
+
+.hero h2{
+    color:inherit;
+    font-size:36px;
+}
+
+.main-container{
+    display:flex;
+    gap:20px;
+    padding:20px;
+}
+
+.content{
+    flex:3;
+}
+
+.sidebar{
+    flex:1;
+}
+
+.stats{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-bottom:20px;
+}
+
+.stat-box,
+.info-card,
+.map-card,
+.side-card{
+    background:rgba(255,255,255,0.8);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    margin-bottom:20px;
+}
+
+.selector{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+select{
+    padding:10px;
+    border-radius:10px;
+}
+
+.map-card{
+    text-align:center;
+}
+
+img{
+    width:95%;
+    border-radius:15px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+img:hover{
+    transform:scale(1.03);
+}
+
+.side-card h2{
+    color:#2563eb;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:10px;
+    background:#22c55e;
+    color:white;
+    cursor:pointer;
+}
+
+.dark-mode{
+    background:#0f172a;
+    color:white;
+}
+
+.dark-mode .hero h2,
+.dark-mode .hero p{
+    color:white;
+}
+
+.dark-mode .stat-box,
+.dark-mode .info-card,
+.dark-mode .map-card,
+.dark-mode .side-card{
+    background:#1e293b;
+    color:white;
+}
+
+.cloud{
+    position:fixed;
+    width:250px;
+    height:80px;
+    background:white;
+    border-radius:100px;
+    opacity:0.2;
+    z-index:-1;
+}
+
+.cloud1{
+    top:100px;
+    animation:moveCloud 40s linear infinite;
+}
+
+.cloud2{
+    top:300px;
+    animation:moveCloud 60s linear infinite;
+}
+
+.cloud3{
+    top:500px;
+    animation:moveCloud 50s linear infinite;
+}
+
+@keyframes moveCloud{
+    from{left:-300px;}
+    to{left:120%;}
+}
+
+@media(max-width:900px){
+    .main-container{
+        flex-direction:column;
+    }
+}

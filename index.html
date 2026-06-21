@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Urban Heat Island Analysis Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="cloud cloud1"></div>
+<div class="cloud cloud2"></div>
+<div class="cloud cloud3"></div>
+
+<header>
+    <h1>🌍 Urban Heat Island Analysis Dashboard</h1>
+    <p>NDVI and LST Analysis for Chennai, Bengaluru, Hyderabad and Kochi</p>
+
+    <button onclick="toggleTheme()">🌙 Dark Mode</button>
+</header>
+
+<section class="hero">
+    <h2>Urban Heat Island Monitoring Using Remote Sensing</h2>
+    <p>
+        Explore the relationship between vegetation cover,
+        land surface temperature and urbanization.
+    </p>
+</section>
+
+<div class="main-container">
+
+    <div class="content">
+
+        <div class="stats">
+            <div class="stat-box">
+                <h2>4</h2>
+                <p>Cities</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>3</h2>
+                <p>Map Layers</p>
+            </div>
+
+            <div class="stat-box">
+                <h2>Landsat 8</h2>
+                <p>Data Source</p>
+            </div>
+        </div>
+
+        <div class="selector">
+            <label><b>Select City:</b></label>
+
+            <select id="city" onchange="changeCity()">
+                <option value="chennai">Chennai</option>
+                <option value="bengaluru">Bengaluru</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="kochi">Kochi</option>
+            </select>
+        </div>
+
+        <div class="info-card">
+            <h2 id="cityName">Chennai</h2>
+            <p id="cityInfo">
+                Chennai is a coastal metropolitan city with rapid urbanization.
+            </p>
+        </div>
+
+        <div class="map-card">
+            <h2>🛰️ Satellite Image</h2>
+            <img id="satellite" src="images/chennai_satellite.jpeg">
+        </div>
+
+        <div class="map-card">
+            <h2>🌱 NDVI Map</h2>
+            <img id="ndvi" src="images/chennai_NDVI.jpeg">
+        </div>
+
+        <div class="map-card">
+            <h2>🌡️ LST Map</h2>
+            <img id="lst" src="images/chennai_LST.jpeg">
+        </div>
+
+    </div>
+
+    <div class="sidebar">
+
+        <div class="side-card">
+            <h2>🌱 What is NDVI?</h2>
+            <p>
+                NDVI measures vegetation health and density using satellite imagery.
+            </p>
+        </div>
+
+        <div class="side-card">
+            <h2>🌡️ What is LST?</h2>
+            <p>
+                LST measures the temperature of the Earth's surface.
+            </p>
+        </div>
+
+        <div class="side-card">
+            <h2>🔍 Key Findings</h2>
+            <ul>
+                <li>Higher NDVI usually means lower temperature.</li>
+                <li>Urban areas show higher LST values.</li>
+                <li>Green spaces reduce Urban Heat Island effects.</li>
+            </ul>
+        </div>
+
+        <div class="side-card">
+            <h2>⚙️ Methodology</h2>
+            <p>
+                Landsat 8 → GEE → NDVI → LST → QGIS → Dashboard
+            </p>
+        </div>
+
+        <div class="side-card">
+            <h2>👨‍💻 Developer</h2>
+            <p><b>SSK</b></p>
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    <h3>Urban Heat Island Analysis Dashboard</h3>
+    <p>Google Earth Engine | QGIS | HTML | CSS | JavaScript</p>
+    <p>© 2026 | Created by SSK</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
